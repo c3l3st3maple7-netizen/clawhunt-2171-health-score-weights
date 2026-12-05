@@ -1,0 +1,11 @@
+{
+  "note": "Fictional ground truth used only to check that the search can recover a known weight vector. Not customer data.",
+  "weights": {
+    "event": 25,
+    "interaction": 20,
+    "resource": 25,
+    "opportunity": 20,
+    "space": 10
+  },
+  "max_l1_distance": 20
+}

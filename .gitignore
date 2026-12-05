@@ -1,0 +1,22 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtualenvs
+.venv/
+venv/
+
+# Generated run records: a real client repo keeps these in the database, not in git
+runs/
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/
+
+# Local configuration with credentials is never committed
+.env
+*.local.yaml

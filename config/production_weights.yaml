@@ -1,0 +1,9 @@
+# Weights currently in production (read-only). The search may move each sub-item at
+# most `max_change_points` away from these values.
+version: "2026.10"
+weights:
+  event: 20
+  interaction: 20
+  resource: 25
+  opportunity: 20
+  space: 15

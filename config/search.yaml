@@ -1,0 +1,15 @@
+# Search settings. All values are read by app/config.py and validated there.
+version: "1"
+search:
+  step: 5
+  minimum: 5
+  maximum: 50
+  max_change_points: 15
+  train_ratio: 0.7
+  bootstrap_rounds: 1000
+  top_k: 5
+  seed: 20261129
+thresholds:
+  active_min: 60
+  silent_max: 40
+  silent_days: 60
